@@ -47,10 +47,6 @@ export default {
                 name:        'Lada Hitam',
                 description: "Lada hitam beraroma kuat yang dipanen dari Lampung dan Bangka — wilayah penghasil lada unggulan Indonesia.",
             },
-            whitePepper: {
-                name:        'Lada Putih',
-                description: "Lada putih premium dari Pulau Bangka, terkenal dengan rasa tajam yang bersih dan kecerahan yang unggul.",
-            },
             cloves: {
                 name:        'Cengkih',
                 description: "Cengkih kaya dan intens yang bersumber dari Kepulauan Maluku — tanah asal rempah berharga ini.",
@@ -58,22 +54,6 @@ export default {
             cinnamon: {
                 name:        'Kayu Manis',
                 description: "Kayu manis Cassia dan Ceylon asli dari Sumatera dan Jawa, menawarkan aroma hangat dan kompleks.",
-            },
-            nutmeg: {
-                name:        'Pala',
-                description: "Pala premium dari Kepulauan Banda, memberikan kehangatan mendalam dan kompleksitas rasa yang kaya.",
-            },
-            chilli: {
-                name:        'Cabai Pedas',
-                description: "Cabai Indonesia yang berapi dari Jawa dan Sulawesi — kandungan kapsaisin tinggi dan tingkat kepedasan yang kuat, ideal untuk produsen makanan dan peramu rempah.",
-            },
-            ginger: {
-                name:        'Jahe',
-                description: "Jahe Indonesia yang aromatik dan segar, ideal untuk industri makanan, restoran, dan produk kesehatan.",
-            },
-            cardamom: {
-                name:        'Kapulaga',
-                description: "Kapulaga hijau wangi dari dataran tinggi Indonesia, dihargai karena kompleksitas bunga manisnya.",
             },
         },
     },
@@ -214,9 +194,9 @@ export default {
         tagline:     'Impor • Ekspor • Solusi Global',
         description: 'Rempah-Rempah Indonesia Premium untuk Pasar Turki',
         website:     'www.vazoglobaltrade.com',
-        email:       'vazoglobaltrade@gmail.com',
-        whatsapp:    '+90 551 362 03 43',
-        phone:       '+90 551 362 03 43',
+        email:       'info@vazoglobaltrade.com',
+        whatsapp:    '+62 851 1161 6034',
+        phone:       '+62 851 1161 6034',
         instagram:   '@vazoglobaltrade',
         linkedin:    'Vazo Global Trade',
         facebook:    'Vazo Global Trade',
