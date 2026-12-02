@@ -146,7 +146,7 @@
                             </button>
 
                             <a
-                                :href="`https://wa.me/905513620343?text=${encodeURIComponent('Hello, I am interested in Indonesian spices from Vazo Global Trade.')}`"
+                                :href="`https://wa.me/6285111616034?text=${encodeURIComponent('Hello, I am interested in Indonesian spices from Vazo Global Trade.')}`"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 border border-green-600/50 text-green-400 font-medium text-sm tracking-wide rounded hover:bg-green-900/20 hover:border-green-500 transition-all duration-300"
@@ -177,7 +177,7 @@
                                 </div>
                                 <div>
                                     <p class="text-vazo-muted text-xs uppercase tracking-wide mb-0.5">Email</p>
-                                    <a href="mailto:vazoglobaltrade@gmail.com" class="text-vazo-cream text-sm font-medium hover:text-vazo-gold transition-colors">vazoglobaltrade@gmail.com</a>
+                                    <a href="mailto:info@vazoglobaltrade.com" class="text-vazo-cream text-sm font-medium hover:text-vazo-gold transition-colors">info@vazoglobaltrade.com</a>
                                 </div>
                             </div>
 
@@ -189,7 +189,7 @@
                                 </div>
                                 <div>
                                     <p class="text-vazo-muted text-xs uppercase tracking-wide mb-0.5">WhatsApp</p>
-                                    <a href="https://wa.me/905513620343" target="_blank" rel="noopener noreferrer" class="text-vazo-cream text-sm font-medium hover:text-green-400 transition-colors">+90 551 362 03 43</a>
+                                    <a href="https://wa.me/6285111616034" target="_blank" rel="noopener noreferrer" class="text-vazo-cream text-sm font-medium hover:text-green-400 transition-colors">+62 851 1161 6034</a>
                                 </div>
                             </div>
                         </div>
