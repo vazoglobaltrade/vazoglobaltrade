@@ -133,56 +133,41 @@ const headerEl  = ref(null)
 const cardEls   = ref([])
 const ctaEl     = ref(null)
 
-const productKeys = ['blackPepper', 'whitePepper', 'cloves', 'cinnamon', 'nutmeg', 'cardamom']
+const productKeys = ['blackPepper', 'cloves', 'cinnamon']
 
 // Spice photos via Unsplash CDN
 const spicePhotos = {
     blackPepper: 'https://images.unsplash.com/photo-1591801058986-9e28e68670f7?auto=format&fit=crop&w=600&h=440&q=80',
-    whitePepper: 'https://images.unsplash.com/photo-1656001901235-7f4fcf73ee5a?auto=format&fit=crop&w=600&h=440&q=80',
     cloves:      'https://images.unsplash.com/photo-1737098211551-8eecee542d88?auto=format&fit=crop&w=600&h=440&q=80',
     cinnamon:    'https://images.unsplash.com/photo-1553499944-e4297a0af1bd?auto=format&fit=crop&w=600&h=440&q=80',
-    nutmeg:      'https://images.unsplash.com/photo-1705231956273-a0c993f7a1d3?auto=format&fit=crop&w=600&h=440&q=80',
-    cardamom:    'https://inaexport.id/uploads/Eksportir_Product/Image/22812/1696471728__Kapulaga%20-Indo.jpg?auto=format&fit=crop&w=600&h=440&q=80',
-}
+  }
 
 // Color wash applied via mix-blend-mode:multiply
 const spiceWash = {
     blackPepper: 'rgba(20,16,10,0.50)',
-    whitePepper: 'rgba(200,185,150,0.25)',
     cloves:      'rgba(80,28,8,0.45)',
     cinnamon:    'rgba(140,68,0,0.40)',
-    nutmeg:      'rgba(100,48,20,0.40)',
-    cardamom:    'rgba(30,80,30,0.40)',
 }
 
 // CSS gradient fallback (shows if photo fails)
 const spiceBgs = {
     blackPepper: 'linear-gradient(145deg, #0d0d0d 0%, #1a1a1a 100%)',
-    whitePepper: 'linear-gradient(145deg, #1a1812 0%, #2a2518 100%)',
     cloves:      'linear-gradient(145deg, #1a0a05 0%, #2d1208 100%)',
     cinnamon:    'linear-gradient(145deg, #1a0e03 0%, #2d1905 100%)',
-    nutmeg:      'linear-gradient(145deg, #160a04 0%, #241508 100%)',
-    cardamom:    'linear-gradient(145deg, #071208 0%, #0d1e0e 100%)',
 }
 
 // Atmospheric glow blobs
 const spiceGlows = {
     blackPepper: 'radial-gradient(circle, #666 0%, transparent 70%)',
-    whitePepper: 'radial-gradient(circle, #d4c49a 0%, transparent 70%)',
     cloves:      'radial-gradient(circle, #8B4513 0%, transparent 70%)',
     cinnamon:    'radial-gradient(circle, #C47722 0%, transparent 70%)',
-    nutmeg:      'radial-gradient(circle, #A0522D 0%, transparent 70%)',
-    cardamom:    'radial-gradient(circle, #4a7c3f 0%, transparent 70%)',
 }
 
 // Thin top-of-card colour stripe
 const spiceGradients = {
     blackPepper: 'linear-gradient(90deg, #1a1a1a, #3d3d3d, #1a1a1a)',
-    whitePepper: 'linear-gradient(90deg, #c8bba0, #e8dcc8, #c8bba0)',
     cloves:      'linear-gradient(90deg, #4a2010, #8B4513, #4a2010)',
     cinnamon:    'linear-gradient(90deg, #7B3F00, #C47722, #7B3F00)',
-    nutmeg:      'linear-gradient(90deg, #5C3317, #A0522D, #5C3317)',
-    cardamom:    'linear-gradient(90deg, #2D5A27, #4a7c3f, #2D5A27)',
 }
 
 function scrollTo(id) {
