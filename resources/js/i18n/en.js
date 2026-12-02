@@ -47,10 +47,6 @@ export default {
                 name:        'Black Pepper',
                 description: "Bold and aromatic black pepper harvested from Lampung and Bangka, Indonesia's premier pepper-growing regions.",
             },
-            whitePepper: {
-                name:        'White Pepper',
-                description: "Premium white pepper from Bangka Island, known for its clean sharp flavour and superior brightness.",
-            },
             cloves: {
                 name:        'Cloves',
                 description: "Rich, intense cloves sourced from the Maluku Islands — the original home of this prized spice.",
@@ -58,22 +54,6 @@ export default {
             cinnamon: {
                 name:        'Cinnamon',
                 description: "True Cassia and Ceylon cinnamon from Sumatra and Java, offering warm and complex aromatic notes.",
-            },
-            nutmeg: {
-                name:        'Nutmeg',
-                description: "Premium nutmeg from the Banda Islands, delivering deep warmth and earthy complexity.",
-            },
-            chilli: {
-                name:        'Spicy Chilli',
-                description: "Fiery Indonesian chillies from Java and Sulawesi — rich capsaicin content and bold heat levels ideal for food manufacturers and spice blenders.",
-            },
-            ginger: {
-                name:        'Ginger',
-                description: "Zingy, aromatic Indonesian ginger, ideal for food manufacturing, restaurants, and wellness products.",
-            },
-            cardamom: {
-                name:        'Cardamom',
-                description: "Fragrant green cardamom from the highlands of Indonesia, prized for its sweet floral complexity.",
             },
         },
     },
@@ -214,9 +194,9 @@ export default {
         tagline:     'Import • Export • Global Solution',
         description: 'Premium Indonesian Spices for the Turkish Market',
         website:     'www.vazoglobaltrade.com',
-        email:       'vazoglobaltrade@gmail.com',
-        whatsapp:    '+90 551 362 03 43',
-        phone:       '+90 551 362 03 43',
+        email:       'info@vazoglobaltrade.com',
+        whatsapp:    '+62 851 1161 6043',
+        phone:       '+62 851 1161 6043',
         instagram:   '@vazoglobaltrade',
         linkedin:    'Vazo Global Trade',
         facebook:    'Vazo Global Trade',
