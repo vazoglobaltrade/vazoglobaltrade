@@ -47,10 +47,6 @@ export default {
                 name:        'Siyah Biber',
                 description: "Endonezya'nın önde gelen biber yetiştirme bölgeleri olan Lampung ve Bangka'dan hasat edilen güçlü ve aromatik siyah biber.",
             },
-            whitePepper: {
-                name:        'Beyaz Biber',
-                description: "Temiz keskin aroması ve üstün berraklığıyla bilinen Bangka Adası'ndan premium beyaz biber.",
-            },
             cloves: {
                 name:        'Karanfil',
                 description: "Bu değerli baharatın anavatanı olan Maluku Adaları'ndan temin edilen zengin, yoğun karanfil.",
@@ -58,22 +54,6 @@ export default {
             cinnamon: {
                 name:        'Tarçın',
                 description: "Sumatra ve Java'dan gerçek Cassia ve Ceylon tarçını — sıcak ve karmaşık aromatik notalar sunuyor.",
-            },
-            nutmeg: {
-                name:        'Küçük Hindistancevizi',
-                description: "Banda Adaları'ndan premium küçük hindistancevizi, derin sıcaklık ve toprak karmaşıklığı sunuyor.",
-            },
-            chilli: {
-                name:        'Acı Biber',
-                description: "Java ve Sulawesi'den Endonezya'nın ateşli biberleri — gıda üreticileri ve baharat harmancıları için ideal yüksek kapsaisin içeriği ve güçlü acılık seviyeleriyle.",
-            },
-            ginger: {
-                name:        'Zencefil',
-                description: "Gıda üretimi, restoranlar ve sağlık ürünleri için ideal, keskin aromatik Endonezya zencefili.",
-            },
-            cardamom: {
-                name:        'Kakule',
-                description: "Tatlı çiçeksi karmaşıklığıyla değer verilen Endonezya yaylalarından kokulu yeşil kakule.",
             },
         },
     },
@@ -214,9 +194,9 @@ export default {
         tagline:     'İthalat • İhracat • Küresel Çözüm',
         description: 'Türkiye Pazarı için Premium Endonezya Baharatları',
         website:     'www.vazoglobaltrade.com',
-        email:       'vazoglobaltrade@gmail.com',
-        whatsapp:    '+90 551 362 03 43',
-        phone:       '+90 551 362 03 43',
+        email:       'info@vazoglobaltrade.com',
+        whatsapp:    '+62 851 1161 6034',
+        phone:       '+62 851 1161 6034',
         instagram:   '@vazoglobaltrade',
         linkedin:    'Vazo Global Trade',
         facebook:    'Vazo Global Trade',
